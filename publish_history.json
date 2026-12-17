@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración para el trabajo y la provisión",
-    "fingerprint": "19ac2397977b34eb1af6d8c780641aa1",
-    "format": "short",
-    "video_id": "8hGH-gfigzU",
-    "title": "🙏 Oración para el trabajo y la provisión #Shorts",
-    "style_index": 0,
-    "timestamp": "2026-10-21T23:17:18.056221Z"
-  },
-  {
     "topic": "Oración de consagración y renovación de fe",
     "fingerprint": "03ecc858fd84f9b8827b4d90b2628fcb",
     "format": "long",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de protección contra el mal — Dios abre puertas hoy #Shorts",
     "style_index": 1,
     "timestamp": "2026-12-16T23:24:33.711129Z"
+  },
+  {
+    "topic": "Oración por provisión económica y laboral",
+    "fingerprint": "6812538538a335d9e18a580c74433c6f",
+    "format": "long",
+    "video_id": "A6uU_cAXZyo",
+    "title": "🙏 Oración por provisión económica y laboral",
+    "style_index": 2,
+    "timestamp": "2026-12-17T07:12:08.986259Z"
   }
 ]
