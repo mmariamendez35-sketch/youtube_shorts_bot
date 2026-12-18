@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración para tener paciencia y esperanza",
-    "fingerprint": "9d890be0d7304e86e9f7497b80907495",
-    "format": "short",
-    "video_id": "rTD38Ag2x0A",
-    "title": "🙏 Oración para tener paciencia y esperanza #Shorts",
-    "style_index": 5,
-    "timestamp": "2026-10-23T23:17:14.229534Z"
-  },
-  {
     "topic": "Oración por provisión económica y laboral",
     "fingerprint": "15b1d2ca1de7bb875650b34a32f9dc5b",
     "format": "long",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración por los hijos — Protección, guía y bendición",
     "style_index": 6,
     "timestamp": "2026-12-18T06:34:41.847699Z"
+  },
+  {
+    "topic": "Oración para el trabajo y la provisión",
+    "fingerprint": "0f7b8d884fa8fb5fe32084f5db937967",
+    "format": "short",
+    "video_id": "R3vaMNbQMWg",
+    "title": "🙏 Oración para el trabajo y la provisión — Entrega tus cargas al Señor #Shorts",
+    "style_index": 7,
+    "timestamp": "2026-12-18T07:57:24.883001Z"
   }
 ]
