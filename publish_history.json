@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de bendición para el hogar",
-    "fingerprint": "eb6417f07b8f180aeddcd6544aaa2c07",
-    "format": "short",
-    "video_id": "ooNReQ1C32Y",
-    "title": "🙏 Oración de bendición para el hogar #Shorts",
-    "style_index": 4,
-    "timestamp": "2026-10-25T23:18:27.960186Z"
-  },
-  {
     "topic": "Oración de gratitud — 10 razones para dar gracias a Dios",
     "fingerprint": "d71a70f99dc2596390d3e6c9e3a6eb3a",
     "format": "long",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de la noche — Meditación y descanso espiritual",
     "style_index": 5,
     "timestamp": "2026-12-20T06:20:18.337083Z"
+  },
+  {
+    "topic": "Oración por la paz interior",
+    "fingerprint": "15efd7526d23c851af45ed836ce2d6f0",
+    "format": "short",
+    "video_id": "iOwrIVAYVR4",
+    "title": "🙏 Oración por la paz interior — Declara bendición en tu vida #Shorts",
+    "style_index": 6,
+    "timestamp": "2026-12-20T07:51:32.914698Z"
   }
 ]
