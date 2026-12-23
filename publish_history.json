@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de guerra espiritual y victoria",
-    "fingerprint": "0fa29b5a59da954248e2dccf07d3d282",
-    "format": "long",
-    "video_id": "jhkyDserWnc",
-    "title": "🙏 Oración de guerra espiritual y victoria",
-    "style_index": 8,
-    "timestamp": "2026-11-01T02:09:48.067572Z"
-  },
-  {
     "topic": "Oración de protección contra el mal",
     "fingerprint": "5e18cfe57c6e5337f05b64974877bd3f",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de perdón y reconciliación — Llena tu corazón de paz #Shorts",
     "style_index": 0,
     "timestamp": "2026-12-23T08:30:49.032034Z"
+  },
+  {
+    "topic": "Oración por los hijos y su futuro",
+    "fingerprint": "1f317dba600d79d4b17ea35c1ff4b761",
+    "format": "short",
+    "video_id": "wzG9nXrTgIg",
+    "title": "🙏 Oración por los hijos y su futuro — Dios abre puertas hoy #Shorts",
+    "style_index": 1,
+    "timestamp": "2026-12-23T17:48:44.282137Z"
   }
 ]
