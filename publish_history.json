@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración contra la soledad y tristeza",
-    "fingerprint": "9fc083b1142cbb8a2a641c356881001a",
-    "format": "short",
-    "video_id": "mDkTrNh3ua4",
-    "title": "🙏 Oración contra la soledad y tristeza #Shorts",
-    "style_index": 2,
-    "timestamp": "2026-11-01T23:24:18.063576Z"
-  },
-  {
     "topic": "Oración de restauración de relaciones rotas",
     "fingerprint": "45134b6ac994e518f35aec807cb515da",
     "format": "long",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de la mañana — 10 minutos con Dios",
     "style_index": 3,
     "timestamp": "2026-12-24T07:23:56.340752Z"
+  },
+  {
+    "topic": "Oración de victoria y declaración de fe",
+    "fingerprint": "b8dc98177e37d8d8baadb7ffd03b28e0",
+    "format": "short",
+    "video_id": "eFcAj6D1d8c",
+    "title": "🙏 Oración de victoria y declaración de fe — No temas, Dios está contigo #Shorts",
+    "style_index": 4,
+    "timestamp": "2026-12-24T08:30:20.615648Z"
   }
 ]
