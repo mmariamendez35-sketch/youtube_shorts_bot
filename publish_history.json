@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de perdón y reconciliación",
-    "fingerprint": "b4b233f1b8bb9d6af250c62f5aacdaca",
-    "format": "short",
-    "video_id": "RhoU98VMo24",
-    "title": "🙏 Oración de perdón y reconciliación #Shorts",
-    "style_index": 6,
-    "timestamp": "2026-11-02T23:28:48.028661Z"
-  },
-  {
     "topic": "Oración por la paz mundial y los que sufren",
     "fingerprint": "d09b3a622121079f763a97231bd23ce2",
     "format": "long",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración por provisión económica y laboral",
     "style_index": 7,
     "timestamp": "2026-12-25T07:52:08.522032Z"
+  },
+  {
+    "topic": "Oración para el trabajo y la provisión",
+    "fingerprint": "020b1d79bcbb9704ad539bce27ff73b1",
+    "format": "short",
+    "video_id": "u-CGn0oHeH0",
+    "title": "🙏 Oración para el trabajo y la provisión — Llena tu corazón de paz #Shorts",
+    "style_index": 8,
+    "timestamp": "2026-12-25T08:45:22.873422Z"
   }
 ]
