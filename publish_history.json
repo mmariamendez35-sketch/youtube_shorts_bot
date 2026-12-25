@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de la noche antes de dormir",
-    "fingerprint": "63fc98694a6f567776b53f73cf8be66b",
-    "format": "short",
-    "video_id": "gRdTZxFOzk4",
-    "title": "🙏 Oración de la noche antes de dormir #Shorts",
-    "style_index": 5,
-    "timestamp": "2026-11-02T17:54:04.732412Z"
-  },
-  {
     "topic": "Oración de perdón y reconciliación",
     "fingerprint": "b4b233f1b8bb9d6af250c62f5aacdaca",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de la noche antes de dormir — Declara bendición en tu vida #Shorts",
     "style_index": 6,
     "timestamp": "2026-12-24T21:55:45.754952Z"
+  },
+  {
+    "topic": "Oración por provisión económica y laboral",
+    "fingerprint": "551a5d44271890b72322e7658f7bd72a",
+    "format": "long",
+    "video_id": "kDQgR-2MEcU",
+    "title": "🙏 Oración por provisión económica y laboral",
+    "style_index": 7,
+    "timestamp": "2026-12-25T07:52:08.522032Z"
   }
 ]
