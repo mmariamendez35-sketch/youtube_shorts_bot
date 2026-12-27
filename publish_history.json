@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración por los que sufren en silencio",
-    "fingerprint": "cfb7c3ca1b8c53a25c491d9f979444de",
-    "format": "short",
-    "video_id": "FwvSgGb--e4",
-    "title": "🙏 Oración por los que sufren en silencio #Shorts",
-    "style_index": 4,
-    "timestamp": "2026-11-04T17:50:37.597717Z"
-  },
-  {
     "topic": "Oración por la pareja y el matrimonio",
     "fingerprint": "c26910804d619c043b611638ec0ba092",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración por la pareja y el matrimonio — Renueva tus fuerzas hoy #Shorts",
     "style_index": 5,
     "timestamp": "2026-12-26T20:48:09.114428Z"
+  },
+  {
+    "topic": "Oración profunda de sanación interior y liberación",
+    "fingerprint": "ddfa8ff5fc8e8a083757868c5743a6cb",
+    "format": "long",
+    "video_id": "6p4sjdBZwSk",
+    "title": "🙏 Oración profunda de sanación interior y liberación",
+    "style_index": 6,
+    "timestamp": "2026-12-27T07:18:37.994706Z"
   }
 ]
