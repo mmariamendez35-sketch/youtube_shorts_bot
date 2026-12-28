@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de guerra espiritual y victoria",
-    "fingerprint": "e7506061ea3efbb4d920a9666c3fb76b",
-    "format": "long",
-    "video_id": "T9HaIlE9Uug",
-    "title": "🙏 Oración de guerra espiritual y victoria",
-    "style_index": 1,
-    "timestamp": "2026-11-06T02:10:53.773512Z"
-  },
-  {
     "topic": "Oración de victoria y declaración de fe",
     "fingerprint": "f5fefed5d43324bb38c6e0ec28f59991",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración para renovar la fe — Recibe tu milagro con fe #Shorts",
     "style_index": 2,
     "timestamp": "2026-12-28T09:35:01.852700Z"
+  },
+  {
+    "topic": "Oración por los que sufren en silencio",
+    "fingerprint": "0cc08896bb7d10737d6bebafc58192b2",
+    "format": "short",
+    "video_id": "ZBllj83By_U",
+    "title": "🙏 Oración por los que sufren en silencio — Protección para tu hogar y familia #Shorts",
+    "style_index": 3,
+    "timestamp": "2026-12-28T21:23:24.558864Z"
   }
 ]
