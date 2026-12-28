@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de agradecimiento profundo",
-    "fingerprint": "d564caf03db7cb9756eb61d206cf6516",
-    "format": "short",
-    "video_id": "KsxCEaaI_p8",
-    "title": "🙏 Oración de agradecimiento profundo #Shorts",
-    "style_index": 8,
-    "timestamp": "2026-11-05T17:55:01.003708Z"
-  },
-  {
     "topic": "Oración de fortaleza cuando te sientes débil",
     "fingerprint": "4f8719c4f08fec6587e7624fe5f26ab4",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración por los enfermos — Llena tu corazón de paz #Shorts",
     "style_index": 0,
     "timestamp": "2026-12-27T21:21:20.641268Z"
+  },
+  {
+    "topic": "Oración de consagración y renovación de fe",
+    "fingerprint": "bca74afcdde0308cdc1033c6232ca38d",
+    "format": "long",
+    "video_id": "lnYzBiVhqqY",
+    "title": "🙏 Oración de consagración y renovación de fe",
+    "style_index": 1,
+    "timestamp": "2026-12-28T08:09:17.851015Z"
   }
 ]
