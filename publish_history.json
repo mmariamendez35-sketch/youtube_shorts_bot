@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración por provisión económica y laboral",
-    "fingerprint": "bc3fb36e1dd4a3645f865c8fa96d46b2",
-    "format": "long",
-    "video_id": "Q0ewQWCb-jk",
-    "title": "🙏 Oración por provisión económica y laboral",
-    "style_index": 4,
-    "timestamp": "2026-11-07T02:03:10.174449Z"
-  },
-  {
     "topic": "Oración de entrega total a Dios",
     "fingerprint": "2320750dcfc6ae319762a39fa965fcae",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de la mañana — 10 minutos con Dios",
     "style_index": 5,
     "timestamp": "2026-12-29T08:23:28.071696Z"
+  },
+  {
+    "topic": "Oración de sanación física y espiritual",
+    "fingerprint": "87ce8894085aad0be6dd80ef5da3eed8",
+    "format": "short",
+    "video_id": "DzAHqwnmsk8",
+    "title": "🙏 Oración de sanación física y espiritual — Declara bendición en tu vida #Shorts",
+    "style_index": 6,
+    "timestamp": "2026-12-29T09:23:20.295618Z"
   }
 ]
