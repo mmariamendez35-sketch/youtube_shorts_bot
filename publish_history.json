@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de la mañana — 10 minutos con Dios",
-    "fingerprint": "e873e317400af2d047c745b8797a40aa",
-    "format": "long",
-    "video_id": "VOQ6c6_GVbA",
-    "title": "🙏 Oración de la mañana — 10 minutos con Dios",
-    "style_index": 8,
-    "timestamp": "2026-11-08T02:14:03.891158Z"
-  },
-  {
     "topic": "Oración de protección contra el mal",
     "fingerprint": "d87b1351aa3fc39d36abeb28d46d8eba",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración para romper maldiciones generacionales",
     "style_index": 0,
     "timestamp": "2026-12-30T07:54:09.903724Z"
+  },
+  {
+    "topic": "Oración de fortaleza cuando te sientes débil",
+    "fingerprint": "6094ccd24e3307e2d806c2c7f03a8d1b",
+    "format": "short",
+    "video_id": "Lrtx9b_aGZg",
+    "title": "🙏 Oración de fortaleza cuando te sientes débil — Dios abre puertas hoy #Shorts",
+    "style_index": 1,
+    "timestamp": "2026-12-30T09:07:45.364961Z"
   }
 ]
