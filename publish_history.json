@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración de la noche antes de dormir",
-    "fingerprint": "5ea7969621939d8b9e6cdf07a92abe56",
-    "format": "short",
-    "video_id": "gxxHzZBSnGQ",
-    "title": "🙏 Oración de la noche antes de dormir #Shorts",
-    "style_index": 6,
-    "timestamp": "2026-11-09T23:34:33.370917Z"
-  },
-  {
     "topic": "Oración para momentos de crisis",
     "fingerprint": "2ddc6a5d9ce3720e4c2b4d52352f0762",
     "format": "short",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de agradecimiento profundo — Entrega tus cargas al Señor #Shorts",
     "style_index": 7,
     "timestamp": "2026-12-31T22:35:35.606916Z"
+  },
+  {
+    "topic": "Oración de la noche — Meditación y descanso espiritual",
+    "fingerprint": "8e0df5bd01f90771cf268c9f1b9aa047",
+    "format": "long",
+    "video_id": "e3kL15PdemU",
+    "title": "🙏 Oración de la noche — Meditación y descanso espiritual",
+    "style_index": 8,
+    "timestamp": "2027-01-01T08:06:18.852046Z"
   }
 ]
