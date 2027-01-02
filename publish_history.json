@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Oración por la paz interior",
-    "fingerprint": "ad80bb67b509b05aa2873dcd8dec648e",
-    "format": "short",
-    "video_id": "w2kSbXa1lEY",
-    "title": "🙏 Si este video llegó a ti: Oración por la paz interior #Shorts",
-    "style_index": 2,
-    "timestamp": "2026-11-10T23:26:03.964246Z"
-  },
-  {
     "topic": "Oración de guerra espiritual y victoria",
     "fingerprint": "55fbd1019023491f2edd205d09e12b93",
     "format": "long",
@@ -1798,5 +1789,14 @@
     "title": "🙏 Oración de la mañana — 10 minutos con Dios",
     "style_index": 3,
     "timestamp": "2027-01-02T07:47:45.977343Z"
+  },
+  {
+    "topic": "Oración por un milagro urgente",
+    "fingerprint": "05bdc55c980813f099777505ad9f88d4",
+    "format": "short",
+    "video_id": "Aj4IULCKztw",
+    "title": "🙏 Oración por un milagro urgente — No temas, Dios está contigo #Shorts",
+    "style_index": 4,
+    "timestamp": "2027-01-02T08:54:53.439664Z"
   }
 ]
